@@ -32,7 +32,8 @@ If you want to deploy your function then you'll need to set your remote config v
 #### Cloudflare
 **Note: you can choose to use something else like ngrok but cloudflare tunnels are much better for long-term development.**
 
-Setup cloudflared cli on your system - follow [their docs](https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/install-and-setup/installation/)
+Setup the cloudflared cli on your system, follow [their docs](https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/install-and-setup/installation/).
+
 If you are creating a tunnel for the first time use the following strategy.
 ```
 # create the tunnel
