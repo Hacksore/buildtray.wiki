@@ -14,7 +14,7 @@ You need at least node v14 and npm v7.
 Create a new firebase project for this if you want to deploy to your own environment otherwise just continue on for local setup.
 You'll need to install the latest firebase cli `npm i -g firebase-tools`.
 
-Create a file in the root of the project called `.runtimeconfig.json`. Add this payload to the file updating the secret with whatever you want.
+Create a file in `apps/api` called `.runtimeconfig.json`. Add this payload to the file updating the secret with whatever you want.
 
 ```json
 {
