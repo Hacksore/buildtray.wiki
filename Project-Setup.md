@@ -19,7 +19,7 @@ Create a file in `apps/api` called `.runtimeconfig.json`. Add this payload to th
 ```json
 {
   "github": {
-    "webook": {
+    "webhook": {
       "secret": "iiketurtles"
     }
   }
