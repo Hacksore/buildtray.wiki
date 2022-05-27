@@ -27,7 +27,7 @@ Create a file in `apps/api` called `.runtimeconfig.json`. Add this payload to th
 ```
 
 If you want to deploy your function then you'll need to set your remote config via this command.
-`firebase functions:config:set github.webook.secret="iiketurtles"`
+`firebase functions:config:set github.webhook.secret="iiketurtles"`
 
 #### Cloudflare
 **Note: you can choose to use something else like ngrok but cloudflare tunnels are much better for long-term development.**
