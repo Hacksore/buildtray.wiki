@@ -59,3 +59,7 @@ Configure your "Webhook URL" based on the tunnel URL we setup previously
 
 Next important one is the signing secret which we created in the first base step
 <img width="702" alt="image" src="https://user-images.githubusercontent.com/996134/170727337-4114d148-7248-4c2b-a2db-60f97dd70626.png">
+
+Also, make sure to enable the permissions for webhooks as well under the Permissions & events tab on the app settings.
+
+![image](https://user-images.githubusercontent.com/996134/170879321-23c0778a-9414-46e8-a790-bde456ab9d2b.png)
